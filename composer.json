@@ -1,9 +1,9 @@
 {
     "name": "sofyco/translation-bundle",
     "type": "symfony-bundle",
-    "version": "1.0.2",
+    "version": "2.0.0",
     "description": "Symfony Translation Bundle",
-    "keywords": ["php", "symfony", "translation", "locale", "loader"],
+    "keywords": ["php", "symfony", "translation", "locale"],
     "homepage": "https://github.com/sofyco/translation-bundle",
     "license": "MIT",
     "authors": [
