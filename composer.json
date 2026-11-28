@@ -1,7 +1,7 @@
 {
     "name": "sofyco/translation-bundle",
     "type": "symfony-bundle",
-    "version": "2.0.0",
+    "version": "3.0.0",
     "description": "Symfony Translation Bundle",
     "keywords": ["php", "symfony", "translation", "locale"],
     "homepage": "https://github.com/sofyco/translation-bundle",
@@ -14,21 +14,21 @@
     ],
     "require": {
         "php": "^8.5",
-        "symfony/framework-bundle": "^8.0",
-        "symfony/translation": "^8.0"
+        "symfony/framework-bundle": "^8.2",
+        "symfony/translation": "^8.2"
     },
     "require-dev": {
-        "phpstan/phpstan": "^2.1",
-        "phpunit/phpunit": "^13.1"
+        "phpstan/phpstan": "^2.3",
+        "phpunit/phpunit": "^13.4"
     },
     "autoload": {
         "psr-4": {
-            "Sofyco\\Bundle\\TranslationBundle\\": "src/"
+            "Sofyco\\Bundle\\SwitchLocaleBundle\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Sofyco\\Bundle\\TranslationBundle\\Tests\\": "tests/"
+            "Sofyco\\Bundle\\SwitchLocaleBundle\\Tests\\": "tests/"
         }
     },
     "config": {

@@ -1,11 +1,11 @@
 <?php declare(strict_types=1);
 
-namespace Sofyco\Bundle\TranslationBundle\DependencyInjection;
+namespace Sofyco\Bundle\SwitchLocaleBundle\DependencyInjection;
 
-use Sofyco\Bundle\TranslationBundle\EventListener\SwitchLocaleListener;
+use Sofyco\Bundle\SwitchLocaleBundle\EventListener\SwitchLocaleListener;
 use Symfony\Component\DependencyInjection\{ContainerBuilder, Definition, Extension\Extension};
 
-final class TranslationExtension extends Extension
+final class SwitchLocaleExtension extends Extension
 {
     public function load(array $configs, ContainerBuilder $container): void
     {

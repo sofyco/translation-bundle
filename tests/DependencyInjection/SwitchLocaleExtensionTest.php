@@ -1,18 +1,18 @@
 <?php declare(strict_types=1);
 
-namespace Sofyco\Bundle\TranslationBundle\Tests\DependencyInjection;
+namespace Sofyco\Bundle\SwitchLocaleBundle\Tests\DependencyInjection;
 
 use PHPUnit\Framework\TestCase;
-use Sofyco\Bundle\TranslationBundle\DependencyInjection\TranslationExtension;
-use Sofyco\Bundle\TranslationBundle\EventListener\SwitchLocaleListener;
+use Sofyco\Bundle\SwitchLocaleBundle\DependencyInjection\SwitchLocaleExtension;
+use Sofyco\Bundle\SwitchLocaleBundle\EventListener\SwitchLocaleListener;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 
-final class TranslationExtensionTest extends TestCase
+final class SwitchLocaleExtensionTest extends TestCase
 {
     public function testLoadRegistersListenerAndLoaderDefinitions(): void
     {
         $container = new ContainerBuilder();
-        $extension = new TranslationExtension();
+        $extension = new SwitchLocaleExtension();
 
         $extension->load(configs: [], container: $container);
 

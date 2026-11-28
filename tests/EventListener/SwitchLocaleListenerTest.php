@@ -1,9 +1,9 @@
 <?php declare(strict_types=1);
 
-namespace Sofyco\Bundle\TranslationBundle\Tests\EventListener;
+namespace Sofyco\Bundle\SwitchLocaleBundle\Tests\EventListener;
 
 use PHPUnit\Framework\TestCase;
-use Sofyco\Bundle\TranslationBundle\EventListener\SwitchLocaleListener;
+use Sofyco\Bundle\SwitchLocaleBundle\EventListener\SwitchLocaleListener;
 use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpKernel\Event\RequestEvent;

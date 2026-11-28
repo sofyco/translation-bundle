@@ -9,7 +9,7 @@
          failOnWarning="true">
     <php>
         <server name="APP_DEBUG" value="false"/>
-        <server name="KERNEL_CLASS" value="Sofyco\Bundle\TranslationBundle\Tests\App\Kernel" force="true"/>
+        <server name="KERNEL_CLASS" value="Sofyco\Bundle\SwitchLocaleBundle\Tests\App\Kernel" force="true"/>
     </php>
 
     <testsuites>

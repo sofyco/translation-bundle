@@ -1,8 +1,8 @@
 <?php declare(strict_types=1);
 
-namespace Sofyco\Bundle\TranslationBundle\Tests\App;
+namespace Sofyco\Bundle\SwitchLocaleBundle\Tests\App;
 
-use Sofyco\Bundle\TranslationBundle\TranslationBundle;
+use Sofyco\Bundle\SwitchLocaleBundle\SwitchLocaleBundle;
 use Symfony\Bundle\FrameworkBundle\FrameworkBundle;
 use Symfony\Bundle\FrameworkBundle\Kernel\MicroKernelTrait;
 use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigurator;
@@ -14,7 +14,7 @@ final class Kernel extends \Symfony\Component\HttpKernel\Kernel
     public function registerBundles(): iterable
     {
         yield new FrameworkBundle();
-        yield new TranslationBundle();
+        yield new SwitchLocaleBundle();
     }
 
     protected function configureContainer(ContainerConfigurator $container): void

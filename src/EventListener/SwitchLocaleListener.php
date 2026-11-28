@@ -1,6 +1,6 @@
 <?php declare(strict_types=1);
 
-namespace Sofyco\Bundle\TranslationBundle\EventListener;
+namespace Sofyco\Bundle\SwitchLocaleBundle\EventListener;
 
 use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
